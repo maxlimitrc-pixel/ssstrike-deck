@@ -1,0 +1,4 @@
+{
+ "functions":{"api/fit-sync.py":{"maxDuration":300,"includeFiles":"{data/*.json,tools/*.py}"}},
+ "crons":[{"path":"/api/fit-sync","schedule":"15 9 * * *"}]
+}
