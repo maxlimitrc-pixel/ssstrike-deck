@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "generated": "2026-12-03T05:20:00Z",
+    "build_from": "4.10.3.13165946",
+    "build_to": "5.0.0.13320575",
+    "ptu": "5.0.0",
+    "live": "4.10.3",
+    "schema": "v2 - per-ship changes[] array covering ALL stat categories spviewer tracks (armor HP, signature EM/IR/Visual, damage modifiers, shields). Each change: {stat,label,group,live,ptu,pct,dir,source,note}. live/ptu may be null when only a % delta is sourced.",
+    "note": "Only ships with a real sourced per-ship numeric change are listed under ships. The 5.0 PTU globally rebalanced ALL ship armor (build 13260598) and shifted combat physics, but CIG has not published per-ship armor numbers; concrete LIVE->PTU figures come from community datamine / TTK-testing videos and the user's own spviewer.eu screenshots, and are unofficial and may change before LIVE. Ships with no confirmed per-ship number are listed under no_confirmed_change rather than given invented values.",
+    "data_source_limitation": "spviewer.eu's own PTU dataset (data.spviewer.eu/spvapi/data/v1/ptu) is gated behind a runtime auth handshake and returns HTTP 403 'Connection denied' from this environment even in a real browser, so the full per-ship stat set (signature absolutes, damage modifiers, penetration, durability) could not be pulled directly. Signature deltas for Tiburon and Glaive below are taken from the user's spviewer screenshots (percent changes only). Armor HP figures are from community datamine. No values are fabricated; where only a % is known, live/ptu are null.",
+    "global_physics_shift": {
+      "note": "Applies to every hull, not a per-ship stat. Source: PTU 5.0.0 DataCore datamine (aether.mobiglass.me, build 13329268) + RSI TTK Balancing Update #6.",
+      "shield_physical_absorption_max": { "live": 45, "ptu": 80, "unit": "%" },
+      "shield_physical_resistance_max": { "live": 25, "ptu": 50, "unit": "%" },
+      "shield_energy_resistance_max": { "live": 0, "ptu": 45, "unit": "%" },
+      "armor_physical_deflection_median": { "live": 18, "ptu": 30 },
+      "armor_energy_deflection_median": { "live": 13, "ptu": 23 },
+      "size2_shield_hp": { "pct": -20, "dir": "nerf" },
+      "turret_hp": { "pct": 60, "dir": "buff" }
+    }
+  },
+  "ships": {
+    "Tiburon": {
+      "display_name": "Aegis Tiburon",
+      "armor": {
+        "label": "Armor HP",
+        "live": 25740,
+        "ptu": 75960,
+        "build": "13273298",
+        "pct": 195.1,
+        "dir": "buff",
+        "source": "datamine",
+        "note": "LIVE 25,740 confirmed by scguru.games + everark-sc (4.10.3 game files). PTU 75,960 from Cpt_Foxyloxy 5.0 TTK Testing Pt.13 datamine (~3x armor buff; 25,740 -> 75,960 = +195%). Physical + energy deflection thresholds also raised so most laser repeaters can no longer dent the armor."
+      },
+      "changes": [
+        { "stat": "armor_hp", "label": "Armor HP", "group": "defense", "live": 25740, "ptu": 75960, "pct": 195.1, "dir": "buff", "source": "datamine", "note": "LIVE 25,740 (scguru.games 4.10.3). PTU 75,960 (Cpt_Foxyloxy 5.0 TTK datamine)." },
+        { "stat": "sig_em", "label": "Signature EM", "group": "signature", "live": null, "ptu": null, "pct": 22.0, "dir": "buff", "source": "spviewer.eu (user screenshot)", "note": "spviewer shows Tiburon EM signature +22% LIVE->PTU. Absolute EM values not retrievable (spviewer PTU API gated); percent only." },
+        { "stat": "sig_ir", "label": "Signature IR", "group": "signature", "live": null, "ptu": null, "pct": 62.0, "dir": "buff", "source": "spviewer.eu (user screenshot)", "note": "spviewer shows Tiburon IR signature +62% LIVE->PTU. Percent only." },
+        { "stat": "sig_visual", "label": "Signature Visual", "group": "signature", "live": null, "ptu": null, "pct": 21.0, "dir": "buff", "source": "spviewer.eu (user screenshot)", "note": "spviewer shows Tiburon Visual signature +21% LIVE->PTU. Percent only." }
+      ]
+    },
+    "Glaive": {
+      "display_name": "Esperia Glaive",
+      "armor": {
+        "label": "Armor HP",
+        "live": 6600,
+        "ptu": 15180,
+        "build": "13273298",
+        "pct": 130.0,
+        "dir": "buff",
+        "source": "datamine-derived",
+        "note": "LIVE 6,600 HP (deflection 22 physical / 14 energy) confirmed by scguru.games + star-citizen.wiki API (VNCL_Glaive). PTU value is DERIVED, not a measured datamine number: the Vanduul-ship TTK datamine (Cpt_Foxyloxy Pt.10) states Vanduul hulls incl. the Esperia Glaive got a +130% armor-health buff and +20% shield HP; 6,600 x 2.30 = 15,180. Exact PTU number not yet published - treat as estimate. The Wrath cannon (Glaive main gun) alpha is confirmed +342% (970 -> 4,287)."
+      },
+      "changes": [
+        { "stat": "armor_hp", "label": "Armor HP", "group": "defense", "live": 6600, "ptu": 15180, "pct": 130.0, "dir": "buff", "source": "datamine-derived", "note": "LIVE 6,600 (wiki/scguru). PTU 15,180 DERIVED from +130% Vanduul armor buff (estimate, not a measured datamine number)." },
+        { "stat": "sig_em", "label": "Signature EM", "group": "signature", "live": null, "ptu": null, "pct": 26.0, "dir": "buff", "source": "spviewer.eu (user screenshot)", "note": "spviewer shows Glaive EM signature +26% LIVE->PTU. Percent only." },
+        { "stat": "sig_ir", "label": "Signature IR", "group": "signature", "live": null, "ptu": null, "pct": 40.0, "dir": "buff", "source": "spviewer.eu (user screenshot)", "note": "spviewer shows Glaive IR signature +40% LIVE->PTU. Percent only." },
+        { "stat": "sig_visual", "label": "Signature Visual", "group": "signature", "live": null, "ptu": null, "pct": 11.0, "dir": "buff", "source": "spviewer.eu (user screenshot)", "note": "spviewer shows Glaive Visual signature +11% LIVE->PTU. Percent only." }
+      ]
+    },
+    "S6 3231 Stingray": {
+      "display_name": "Anvil S6 3231 Stingray",
+      "armor": { "label": "Armor HP", "live": 3231, "ptu": 7986, "build": "13329268", "pct": 147.2, "dir": "buff", "source": "datamine" },
+      "changes": [
+        { "stat": "armor_hp", "label": "Armor HP", "group": "defense", "live": 3231, "ptu": 7986, "build": "13329268", "pct": 147.2, "dir": "buff", "source": "datamine" },
+        { "stat": "ballistic_threshold", "label": "Ballistic resist", "group": "defense", "live": 8, "ptu": 39, "build": "13329268", "pct": 387.5, "dir": "buff", "source": "datamine" },
+        { "stat": "energy_threshold", "label": "Energy resist", "group": "defense", "live": 7, "ptu": 23, "build": "13329268", "pct": 228.6, "dir": "buff", "source": "datamine" }
+      ]
+    },
+    "Liberator": {
+      "display_name": "Anvil Liberator",
+      "armor": { "label": "Armor HP", "live": 74800, "ptu": 152000, "build": "13273298", "pct": 103.2, "dir": "buff", "source": "datamine", "note": "cavalera.news datamine (build 13273298): armor 74,800 -> 152,000, ballistic + energy resistance thresholds raised, and hull moved from size 6 to size 5 (large hangar)." },
+      "changes": [
+        { "stat": "armor_hp", "label": "Armor HP", "group": "defense", "live": 74800, "ptu": 152000, "build": "13273298", "pct": 103.2, "dir": "buff", "source": "datamine", "note": "cavalera.news datamine: armor 74,800 -> 152,000; hull moved size 6 -> size 5." }
+      ]
+    },
+    "Gatac Hyun": {
+      "display_name": "Drake Gatac Hyun",
+      "armor": { "label": "Armor HP", "live": 8500, "ptu": 34000, "build": "13273298", "pct": 300.0, "dir": "buff", "source": "datamine" },
+      "changes": [
+        { "stat": "armor_hp", "label": "Armor HP", "group": "defense", "live": 8500, "ptu": 34000, "build": "13273298", "pct": 300.0, "dir": "buff", "source": "datamine" }
+      ]
+    },
+    "Polaris": {
+      "display_name": "Anvil Polaris",
+      "armor_threshold": { "label": "Armor resist thresholds", "live": null, "ptu": null, "build": "13273298", "pct": null, "dir": "buff", "source": "datamine", "note": "cavalera.news datamine: Polaris armor resistance thresholds increased (physical + energy). No concrete armor-HP number published, so no numeric diff is shown. LIVE armor HP baseline 48,960 (scguru.games)." },
+      "changes": [
+        { "stat": "armor_threshold", "label": "Armor resist thresholds", "group": "defense", "live": null, "ptu": null, "build": "13273298", "pct": null, "dir": "buff", "source": "datamine", "note": "cavalera.news datamine: physical + energy armor resistance thresholds increased. No concrete number published. LIVE armor HP baseline 48,960 (scguru.games)." }
+      ]
+    }
+  },
+  "no_confirmed_change": [
+    { "ship": "Carrack", "reason": "Covered by the global armor rebalance only; no per-ship PTU number published. LIVE armor HP 18,700 (scguru.games)." },
+    { "ship": "Banu Defender", "reason": "No per-ship PTU number published. LIVE armor HP 5,400 (scguru.games). Note: deck entry is a placeholder hull, not the datamined Banu Defender." },
+    { "ship": "Mantis P-72", "reason": "No per-ship PTU number published. Note: deck entry name does not match a datamined hull (RSI Mantis armor 5,760 / Kruger P-72 360)." },
+    { "ship": "Anvil Cannon", "reason": "No per-ship PTU number published. Note: deck entry is a placeholder hull, not a datamined Anvil ship." },
+    { "ship": "Cutlass Black", "reason": "No per-ship PTU number published. LIVE armor HP 7,290 (scguru.games)." },
+    { "ship": "Hammerhead LTV", "reason": "No per-ship PTU number published. Note: deck entry is the ground tank; the Aegis Hammerhead gunship LIVE armor is 25,740 (scguru.games)." },
+    { "ship": "F7A Hornet Mk II", "reason": "No per-ship armor PTU number published. LIVE armor HP 6,600 (scguru.games). Dec 2026 subscriber promo lets you fly it free." },
+    { "ship": "F7C-M Hornet Mk II", "reason": "No per-ship armor PTU number published. LIVE armor HP 6,600 (scguru.games)." },
+    { "ship": "Mercury Star Runner", "reason": "No per-ship armor PTU number published. LIVE armor HP 14,560 (scguru.games)." },
+    { "ship": "Sidewinder", "reason": "No per-ship armor PTU number published. LIVE armor HP not in datamine set." },
+    { "ship": "325A Mustang", "reason": "No per-ship armor PTU number published. Mustang-line LIVE armor ~2,000 (scguru.games)." },
+    { "ship": "Starlancer", "reason": "No per-ship armor PTU number published. Starlancer TAC LIVE armor 18,150 / Starlancer MAX 12,100 (scguru.games)." }
+  ]
+}
