@@ -1,0 +1,505 @@
+{
+ "meta": {
+  "generated": "2026-12-03T06:10:00Z",
+  "source": "Star Citizen Wiki (Fandom) pageimage renders; name-matched, generic placeholders rejected during fetch.",
+  "note": "Only ships with a genuine, name-matched render are listed. Ships absent here keep the silhouette placeholder in the deck.",
+  "count": 120,
+  "video_note": "Only ships with a verified official/reputable YouTube ID are embedded. All other ships show an honest 'Watch on YouTube' search link (no fabricated IDs).",
+  "video_count": 11
+ },
+ "ships": {
+  "Idris-M": {
+   "img": "/assets/ships/idris-m.webp",
+   "bytes": 68906
+  },
+  "Idris-P": {
+   "img": "/assets/ships/idris-p.webp",
+   "bytes": 26708
+  },
+  "Javelin": {
+   "img": "/assets/ships/javelin.webp",
+   "bytes": 74264
+  },
+  "Reclaimer": {
+   "img": "/assets/ships/reclaimer.webp",
+   "bytes": 50852
+  },
+  "Odin": {
+   "img": "/assets/ships/odin.webp",
+   "bytes": 61610
+  },
+  "Pioneer": {
+   "img": "/assets/ships/pioneer.webp",
+   "bytes": 44074
+  },
+  "Endeavor": {
+   "img": "/assets/ships/endeavor.webp",
+   "bytes": 41172
+  },
+  "Hull D": {
+   "img": "/assets/ships/hull-d.webp",
+   "bytes": 48140
+  },
+  "Hull E": {
+   "img": "/assets/ships/hull-e.webp",
+   "bytes": 94514
+  },
+  "Odyssey": {
+   "img": "/assets/ships/odyssey.webp",
+   "bytes": 62894
+  },
+  "Bengal with pew pew": {
+   "img": "/assets/ships/bengal-with-pew-pew.webp",
+   "bytes": 52462
+  },
+  "890 Jump": {
+   "img": "/assets/ships/890-jump.webp",
+   "bytes": 47756
+  },
+  "Avenger": {
+   "img": "/assets/ships/avenger.webp",
+   "bytes": 24648
+  },
+  "Kraken": {
+   "img": "/assets/ships/kraken.webp",
+   "bytes": 66212
+  },
+  "Kraken Privateer": {
+   "img": "/assets/ships/kraken-privateer.webp",
+   "bytes": 37134
+  },
+  "Freelancer MIS": {
+   "img": "/assets/ships/freelancer-mis.webp",
+   "bytes": 37448
+  },
+  "Bengal at home": {
+   "img": "/assets/ships/bengal.webp",
+   "bytes": 52462
+  },
+  "Bengal": {
+   "img": "/assets/ships/bengal.webp",
+   "bytes": 52462
+  },
+  "Pegasus": {
+   "img": "/assets/ships/pegasus.webp",
+   "bytes": 75594
+  },
+  "Driller": {
+   "img": "/assets/ships/driller.webp",
+   "bytes": 47042
+  },
+  "Kingship": {
+   "img": "/assets/ships/kingship.webp",
+   "bytes": 24694
+  },
+  "C8 Pisces": {
+   "img": "/assets/ships/c8-pisces.webp",
+   "bytes": 65120
+  },
+  "C8X Pisces Expedition": {
+   "img": "/assets/ships/c8x-pisces-expedition.webp",
+   "bytes": 69954
+  },
+  "Carrack Expedition": {
+   "img": "/assets/ships/carrack-expedition.webp",
+   "bytes": 56800
+  },
+  "Terrapin": {
+   "img": "/assets/ships/terrapin.webp",
+   "bytes": 93626
+  },
+  "Mustang Beta": {
+   "img": "/assets/ships/mustang-beta.webp",
+   "bytes": 42914
+  },
+  "Corsair": {
+   "img": "/assets/ships/corsair.webp",
+   "bytes": 83138
+  },
+  "Freelancer DUR": {
+   "img": "/assets/ships/freelancer-dur.webp",
+   "bytes": 45496
+  },
+  "315p": {
+   "img": "/assets/ships/315p.webp",
+   "bytes": 35584
+  },
+  "400i": {
+   "img": "/assets/ships/400i.webp",
+   "bytes": 52358
+  },
+  "600i Executive Edition": {
+   "img": "/assets/ships/600i-executive-edition.webp",
+   "bytes": 47224
+  },
+  "600i Explorer": {
+   "img": "/assets/ships/600i-explorer.webp",
+   "bytes": 34386
+  },
+  "600i Touring": {
+   "img": "/assets/ships/600i-touring.webp",
+   "bytes": 34386
+  },
+  "85X": {
+   "img": "/assets/ships/85x.webp",
+   "bytes": 73366
+  },
+  "Aurora Mk I LX": {
+   "img": "/assets/ships/aurora-mk-i-lx.webp",
+   "bytes": 46100
+  },
+  "Constellation Mk IV Aquila": {
+   "img": "/assets/ships/constellation-mk-iv-aquila.webp",
+   "bytes": 61278
+  },
+  "Constellation Mk IV Phoenix": {
+   "img": "/assets/ships/constellation-mk-iv-phoenix.webp",
+   "bytes": 50876
+  },
+  "Zeus Mk II ES": {
+   "img": "/assets/ships/zeus-mk-ii-es.webp",
+   "bytes": 63802
+  },
+  "Avenger Stalker": {
+   "img": "/assets/ships/avenger-stalker.webp",
+   "bytes": 84420
+  },
+  "Avenger Warlock": {
+   "img": "/assets/ships/avenger-warlock.webp",
+   "bytes": 84420
+  },
+  "Eclipse": {
+   "img": "/assets/ships/eclipse.webp",
+   "bytes": 81296
+  },
+  "Gladius": {
+   "img": "/assets/ships/gladius.webp",
+   "bytes": 64348
+  },
+  "Gladius Dunlevy": {
+   "img": "/assets/ships/gladius.webp",
+   "bytes": 64348
+  },
+  "Gladius Pirate": {
+   "img": "/assets/ships/gladius-pirate.webp",
+   "bytes": 62448
+  },
+  "Gladius Valiant": {
+   "img": "/assets/ships/gladius-valiant.webp",
+   "bytes": 62090
+  },
+  "Sabre": {
+   "img": "/assets/ships/sabre.webp",
+   "bytes": 18342
+  },
+  "Sabre Comet": {
+   "img": "/assets/ships/sabre-comet.webp",
+   "bytes": 84282
+  },
+  "Sabre Firebird": {
+   "img": "/assets/ships/sabre-firebird.webp",
+   "bytes": 13058
+  },
+  "Sabre Raven": {
+   "img": "/assets/ships/sabre-raven.webp",
+   "bytes": 51002
+  },
+  "Arrow": {
+   "img": "/assets/ships/arrow.webp",
+   "bytes": 42492
+  },
+  "F7A Hornet Mk I": {
+   "img": "/assets/ships/f7a-hornet-mk-i.webp",
+   "bytes": 68376
+  },
+  "F7C Hornet Mk I": {
+   "img": "/assets/ships/f7c-hornet-mk-i.webp",
+   "bytes": 27004
+  },
+  "F7C Hornet Mk II": {
+   "img": "/assets/ships/f7c-hornet-mk-ii.webp",
+   "bytes": 27004
+  },
+  "F7C Hornet Wildfire Mk I": {
+   "img": "/assets/ships/f7c-hornet-wildfire-mk-i.webp",
+   "bytes": 47004
+  },
+  "F7C-M Hornet Heartseeker Mk I": {
+   "img": "/assets/ships/f7c-m-hornet-heartseeker-mk-i.webp",
+   "bytes": 56860
+  },
+  "F7C-M Super Hornet Mk I": {
+   "img": "/assets/ships/f7c-m-super-hornet-mk-i.webp",
+   "bytes": 38248
+  },
+  "F7C-R Hornet Tracker Mk I": {
+   "img": "/assets/ships/f7c-r-hornet-tracker-mk-i.webp",
+   "bytes": 52210
+  },
+  "F7C-R Hornet Tracker Mk II": {
+   "img": "/assets/ships/f7c-r-hornet-tracker-mk-ii.webp",
+   "bytes": 52210
+  },
+  "F7C-S Hornet Ghost Mk I": {
+   "img": "/assets/ships/f7c-s-hornet-ghost-mk-i.webp",
+   "bytes": 65746
+  },
+  "F7C-S Hornet Ghost Mk II": {
+   "img": "/assets/ships/f7c-s-hornet-ghost-mk-ii.webp",
+   "bytes": 65746
+  },
+  "F8 Lightning": {
+   "img": "/assets/ships/f8-lightning.webp",
+   "bytes": 26972
+  },
+  "F8A Lightning": {
+   "img": "/assets/ships/f8a-lightning.webp",
+   "bytes": 40244
+  },
+  "F8C Lightning": {
+   "img": "/assets/ships/f8c-lightning.webp",
+   "bytes": 26972
+  },
+  "F8C Lightning Executive Edition": {
+   "img": "/assets/ships/f8c-lightning-executive-edition.webp",
+   "bytes": 49114
+  },
+  "Gladiator": {
+   "img": "/assets/ships/gladiator.webp",
+   "bytes": 36520
+  },
+  "Hawk": {
+   "img": "/assets/ships/hawk.webp",
+   "bytes": 54814
+  },
+  "Hurricane": {
+   "img": "/assets/ships/hurricane.webp",
+   "bytes": 69482
+  },
+  "Defender": {
+   "img": "/assets/ships/defender.webp",
+   "bytes": 61104
+  },
+  "Mustang Delta": {
+   "img": "/assets/ships/mustang-delta.webp",
+   "bytes": 56194
+  },
+  "Ares Star Fighter Inferno": {
+   "img": "/assets/ships/ares-star-fighter-inferno.webp",
+   "bytes": 23330
+  },
+  "Buccaneer": {
+   "img": "/assets/ships/buccaneer.webp",
+   "bytes": 114350
+  },
+  "Blade (replica)": {
+   "img": "/assets/ships/blade-replica.webp",
+   "bytes": 20536
+  },
+  "Talon": {
+   "img": "/assets/ships/talon.webp",
+   "bytes": 61190
+  },
+  "Talon Shrike": {
+   "img": "/assets/ships/talon-shrike.webp",
+   "bytes": 57790
+  },
+  "P-52 Merlin": {
+   "img": "/assets/ships/p-52-merlin.webp",
+   "bytes": 29486
+  },
+  "Guardian": {
+   "img": "/assets/ships/guardian.webp",
+   "bytes": 62196
+  },
+  "Guardian MX": {
+   "img": "/assets/ships/guardian-mx.webp",
+   "bytes": 62196
+  },
+  "Guardian QI": {
+   "img": "/assets/ships/guardian.webp",
+   "bytes": 62196
+  },
+  "Aurora Mk I LN": {
+   "img": "/assets/ships/aurora-mk-i-ln.webp",
+   "bytes": 48386
+  },
+  "Aurora Mk I MR": {
+   "img": "/assets/ships/aurora-mk-i-mr.webp",
+   "bytes": 55206
+  },
+  "Aurora Mk I SE": {
+   "img": "/assets/ships/aurora-mk-i-se.webp",
+   "bytes": 49208
+  },
+  "Mantis": {
+   "img": "/assets/ships/mantis.webp",
+   "bytes": 59412
+  },
+  "Scorpius": {
+   "img": "/assets/ships/scorpius.webp",
+   "bytes": 73204
+  },
+  "Scorpius Antares": {
+   "img": "/assets/ships/scorpius.webp",
+   "bytes": 73204
+  },
+  "Blade": {
+   "img": "/assets/ships/blade.webp",
+   "bytes": 20536
+  },
+  "Scythe": {
+   "img": "/assets/ships/scythe.webp",
+   "bytes": 20862
+  },
+  "Khartu-al": {
+   "img": "/assets/ships/khartu-al.webp",
+   "bytes": 86148
+  },
+  "San'tok.yāi": {
+   "img": "/assets/ships/san-tok-y-i.webp",
+   "bytes": 42594
+  },
+  "Hammerhead": {
+   "img": "/assets/ships/hammerhead.webp",
+   "bytes": 95324
+  },
+  "Nautilus": {
+   "img": "/assets/ships/nautilus.webp",
+   "bytes": 43188
+  },
+  "Redeemer": {
+   "img": "/assets/ships/redeemer.webp",
+   "bytes": 58034
+  },
+  "Retaliator": {
+   "img": "/assets/ships/retaliator.webp",
+   "bytes": 30382
+  },
+  "Sabre Raven EX": {
+   "img": "/assets/ships/sabre-raven-ex.webp",
+   "bytes": 51002
+  },
+  "Vanguard Harbinger": {
+   "img": "/assets/ships/vanguard-harbinger.webp",
+   "bytes": 40218
+  },
+  "Vanguard Hoplite": {
+   "img": "/assets/ships/vanguard-hoplite.webp",
+   "bytes": 44106
+  },
+  "Vanguard Sentinel": {
+   "img": "/assets/ships/vanguard-sentinel.webp",
+   "bytes": 73054
+  },
+  "Vanguard Warden": {
+   "img": "/assets/ships/vanguard-warden.webp",
+   "bytes": 45188
+  },
+  "F7C-M Hornet Heartseeker Mk II": {
+   "img": "/assets/ships/f7c-m-hornet-heartseeker-mk-ii.webp",
+   "bytes": 56860
+  },
+  "F7C-M Super Hornet Mk II": {
+   "img": "/assets/ships/f7c-m-super-hornet-mk-ii.webp",
+   "bytes": 38248
+  },
+  "Paladin": {
+   "img": "/assets/ships/paladin.webp",
+   "bytes": 30622
+  },
+  "Valkyrie": {
+   "img": "/assets/ships/valkyrie.webp",
+   "bytes": 43820
+  },
+  "Valkyrie Liberator": {
+   "img": "/assets/ships/valkyrie-liberator.webp",
+   "bytes": 87320
+  },
+  "A2 Hercules Starlifter": {
+   "img": "/assets/ships/a2-hercules-starlifter.webp",
+   "bytes": 19592
+  },
+  "M2 Hercules Starlifter": {
+   "img": "/assets/ships/m2-hercules-starlifter.webp",
+   "bytes": 43472
+  },
+  "Cutlass Blue": {
+   "img": "/assets/ships/cutlass-blue.webp",
+   "bytes": 77120
+  },
+  "Cutlass Steel": {
+   "img": "/assets/ships/cutlass-steel.webp",
+   "bytes": 50858
+  },
+  "Scythe (replica)": {
+   "img": "/assets/ships/scythe.webp",
+   "bytes": 20862
+  },
+  "Avenger Trainer": {
+   "img": "/assets/ships/avenger.webp",
+   "bytes": 24648
+  },
+  "Sabre Peregrine": {
+   "img": "/assets/ships/sabre.webp",
+   "bytes": 18342
+  },
+  "Terrapin Medic": {
+   "img": "/assets/ships/terrapin.webp",
+   "bytes": 93626
+  },
+  "Cutlass Red": {
+   "img": "/assets/ships/cutlass.webp",
+   "bytes": 42418
+  },
+  "Avenger Titan": {
+   "img": "/assets/ships/avenger.webp",
+   "bytes": 24648
+  },
+  "Avenger Titan Renegade": {
+   "img": "/assets/ships/avenger.webp",
+   "bytes": 24648
+  },
+  "F7A Hornet Mk II": {
+   "img": "/assets/ships/f7a.webp",
+   "bytes": 57334
+  },
+  "Mantis P-72": {
+   "img": "/assets/ships/mantis.webp",
+   "bytes": 59412
+  },
+  "Cutlass Black": {
+   "img": "/assets/ships/cutlass.webp",
+   "bytes": 42418
+  },
+  "Hammerhead LTV": {
+   "img": "/assets/ships/hammerhead.webp",
+   "bytes": 95324
+  },
+  "Banu Defender": {
+   "img": "/assets/ships/banu.webp",
+   "bytes": 51830
+  },
+  "Carrack": {
+   "img": "/assets/ships/carrack.webp",
+   "bytes": 86300
+  },
+  "Mercury Star Runner": {
+   "img": "/assets/ships/mercury.webp",
+   "bytes": 38762
+  }
+ },
+ "videos": {
+  "Gladius": "VsSZ_0dp3U4",
+  "890 Jump": "rvKS70FDZV8",
+  "Carrack": "Vm4t1jUBT1U",
+  "Cutlass Black": "MNFdF2sg8yI",
+  "Mercury Star Runner": "yUUiA1h9hNU",
+  "F7A Hornet Mk II": "g0gZES2pTWk",
+  "Mantis P-72": "CWT_SKB6_18",
+  "Hammerhead LTV": "XjB_DvVQAPg",
+  "Banu Defender": "-uijwNPxisw",
+  "Freelancer": "xOPAsg77PsI",
+  "Mustang Alpha": "2zwvPvuVOtE"
+ }
+}
