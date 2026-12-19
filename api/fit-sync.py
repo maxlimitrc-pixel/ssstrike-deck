@@ -1,1 +1,55 @@
-ZnJvbSBodHRwLnNlcnZlciBpbXBvcnQgQmFzZUhUVFBSZXF1ZXN0SGFuZGxlcgpmcm9tIHVybGxpYi5wYXJzZSBpbXBvcnQgdXJsc3BsaXQscGFyc2VfcXMKaW1wb3J0IG9zLGpzb24saG1hYyxzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCnN5cy5wYXRoLmluc2VydCgwLHN0cihQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXSkpCmZyb20gdG9vbHMuc3luYyBpbXBvcnQgcmVkaXMsY3VycmVudCxzeW5jCgpjbGFzcyBoYW5kbGVyKEJhc2VIVFRQUmVxdWVzdEhhbmRsZXIpOgogZGVmIHJlc3BvbmQoc2VsZixzdGF0dXMsb2JqLHB1YmxpYz1GYWxzZSk6CiAgYm9keT1qc29uLmR1bXBzKG9iaixzZXBhcmF0b3JzPSgnLCcsJzonKSxhbGxvd19uYW49RmFsc2UpLmVuY29kZSgpCiAgc2VsZi5zZW5kX3Jlc3BvbnNlKHN0YXR1cykKICBzZWxmLnNlbmRfaGVhZGVyKCdDb250ZW50LVR5cGUnLCdhcHBsaWNhdGlvbi9qc29uJykKICBzZWxmLnNlbmRfaGVhZGVyKCdDYWNoZS1Db250cm9sJywncHVibGljLCBzLW1heGFnZT0zMDAsIG1heC1hZ2U9MCcgaWYgcHVibGljIGVsc2UgJ25vLXN0b3JlJykKICBzZWxmLnNlbmRfaGVhZGVyKCdDb250ZW50LUxlbmd0aCcsc3RyKGxlbihib2R5KSkpCiAgc2VsZi5lbmRfaGVhZGVycygpO3NlbGYud2ZpbGUud3JpdGUoYm9keSkKIGRlZiBkb19HRVQoc2VsZik6CiAgdmlldz1wYXJzZV9xcyh1cmxzcGxpdChzZWxmLnBhdGgpLnF1ZXJ5KS5nZXQoJ3ZpZXcnLFsncnVuJ10pWzBdCiAgaWYgdmlldyBub3QgaW4gKCdzdGF0dXMnLCdMSVZFJywnUFRVJywncnVuJyk6cmV0dXJuIHNlbGYucmVzcG9uZCg0MDAseydlcnJvcic6J0ludmFsaWQgdmlldyd9KQogIGlmIHZpZXc9PSdydW4nOgogICBzZWNyZXQ9b3MuZ2V0ZW52KCdDUk9OX1NFQ1JFVCcpCiAgIGlmIG5vdCBzZWNyZXQgb3Igbm90IGhtYWMuY29tcGFyZV9kaWdlc3Qoc2VsZi5oZWFkZXJzLmdldCgnQXV0aG9yaXphdGlvbicsJycpLCdCZWFyZXIgJytzZWNyZXQpOnJldHVybiBzZWxmLnJlc3BvbmQoNDAxLHsnZXJyb3InOidTY2hlZHVsZWQgYWNjZXNzIG9ubHknfSkKICBpZiBub3QgYWxsKG9zLmdldGVudihrKSBmb3IgayBpbiBbJ1VQU1RBU0hfUkVESVNfUkVTVF9VUkwnLCdVUFNUQVNIX1JFRElTX1JFU1RfVE9LRU4nXSk6cmV0dXJuIHNlbGYucmVzcG9uZCg1MDMseydlcnJvcic6J1N5bmMgc3RvcmFnZSBub3QgY29uZmlndXJlZCd9KQogIHRyeToKICAgaWYgdmlldz09J3N0YXR1cyc6cmV0dXJuIHNlbGYucmVzcG9uZCgyMDAsanNvbi5sb2FkcyhyZWRpcygnR0VUJywnc3NzdHJpa2U6djI6c3RhdHVzJykgb3IgJ3t9JyksVHJ1ZSkKICAgaWYgdmlldyE9J3J1bic6CiAgICBkYXRhPWN1cnJlbnQodmlldyxUcnVlKQogICAgcmV0dXJuIHNlbGYucmVzcG9uZCgyMDAgaWYgZGF0YSBlbHNlIDQwNCxkYXRhIG9yIHsnZXJyb3InOidObyBlcXVpcG1lbnQgc25hcHNob3QnfSxUcnVlKQogICBpZiBub3QgcmVkaXMoJ1NFVCcsJ3Nzc3RyaWtlOnYyOmxvY2snLCdidXN5JywnTlgnLCdFWCcsJzMzMCcpOnJldHVybiBzZWxmLnJlc3BvbmQoNDA5LHsnZXJyb3InOidBbHJlYWR5IHJ1bm5pbmcnfSkKICAgdHJ5OgogICAgcmVwb3J0PXt9CiAgICBmb3IgY2ggaW4gKCdMSVZFJywnUFRVJyk6CiAgICAgcmVwb3J0W2NoXT1zeW5jKGNoLHJlbW90ZT1UcnVlKQogICAgIHJlZGlzKCdTRVQnLCdzc3N0cmlrZTp2MjpzdGF0dXMnLGpzb24uZHVtcHMocmVwb3J0KSkKICAgIHJldHVybiBzZWxmLnJlc3BvbnNlKDUwMiBpZiBhbnkoJ2Vycm9yJyBpbiByIDZm9yIHIgaW4gcmVwb3J0LnZhbHVlcygpKSBlbHNlIDIwMCxyZXBvcnQpCiAgIGZpbmFsbHk6cmVkaXMoJ0RFTCcsJ3Nzc3RyaWtlOnYyOmxvY2snKQogIGV4Y2VwdCBFeGNlcHRpb246cmV0dXJuIHNlbGYucmVzcG9uZCg1MDMseydlcnJvcic6J1N5bmMgdW5hdmFpbGFibGUnfSkKIGRlZiBkb19QT1NUKHNlbGYpOgogIG9yaWdpbj11cmxzcGxpdChzZWxmLmhlYWRlcnMuZ2V0KCdPcmlnaW4nLCcnKSkKICBpZiBvcmlnaW4ubmV0bG9jIT1zZWxmLmhlYWRlcnMuZ2V0KCdIb3N0Jykgb3Igb3JpZ2luLnNjaGVtZSBub3QgaW4gKCdodHRwJywnaHR0cHMnKSBvciBzZWxmLmhlYWRlcnMuZ2V0KCdYLVNTc3RyaWtlLUFjdGlvbicpIT0nUFRVJzoKICAgcmV0dXJuIHNlbGYucmVzcG9uZCg0MDMseydlcnJvcic6J1NhbWUtb3JpZ2luIHJlcXVlc3RzIG9ubHknfSkKICBpZiBub3QgYWxsKG9zLmdldGVudihrKSBmb3IgayBpbiBbJ1VQU1RBU0hfUkVESVNfUkVTVF9VUkwnLCdVUFNUQVNIX1JFRElTX1JFU1RfVE9LRU4nXSk6CiAgIHJldHVybiBzZWxmLnJlc3BvbmQoNTAzLHsnZXJyb3InOidTeW5jIHN0b3JhZ2Ugbm90IGNvbmZpZ3VyZWQnfSkKICB0cnk6CiAgIGlmIG5vdCByZWRpcygnU0VUJywnc3NzdHJpa2U6djI6bG9jaycsJ21hbnVhbCcsJ05YJywnRVgnLCczMzAnKTpyZXR1cm4gc2VsZi5yZXNwb25kKDQwOSx7J2Vycm9yJzonVXBkYXRlIGFscmVhZHkgcnVubmluZyd9KQogICB0cnk6CiAgICBpZiBub3QgcmVkaXMoJ1NFVCcsJ3Nzc3RyaWtlOnYyOnB0dS1jb29sZG93bicsJzEnLCdOWCcsJ0VYJywnOTAwJyk6CiAgICAgcmV0dXJuIHNlbGYucmVzcG9uZCg0MjkseydlcnJvcic6J1BUVSBjaGVja2VkIHdpdGhpbiAxNSBtaW51dGVzLiBSZWxvYWQgc25hcHNob3RzIHRvIHNlZSByZXN1bHRzLid9KQogICAgcmVzdWx0PXN5bmMoJ1BUVScscmVtb3RlPVRydWUsZm9yY2U9VHJ1ZSkKICAgIHJlcG9ydD1qc29uLmxvYWRzKHJlZGlzKCdHRVQnLCdzc3N0cmlrZTp2MjpzdGF0dXMnKSBvciAne30nKQogICAgcmVwb3J0WydQVFUnXT1yZXN1bHQKICAgIHJlZGlzKCdTRVQnLCdzc3N0cmlrZTp2MjpzdGF0dXMnLGpzb24uZHVtcHMocmVwb3J0KSkKICAgIGlmICdlcnJvcicgaW4gcmVzdWx0OnJldHVybiBzZWxmLnJlc3BvbnNlKDUwMix7J2Vycm9yJzpyZXN1bHRbJ3N0YXRlJ119KQogICAgcmV0dXJuIHNlbGYucmVzcG9uc2UoMjAwLHJlc3VsdCkKICAgZmluYWxseTpyZWRpcygnREVMJywnc3NzdHJpa2U6djI6bG9jaycpCiAgZXhjZXB0IEV4Y2VwdGlvbjpyZXR1cm4gc2VsZi5yZXNwb25zZSg1MDMseydlcnJvcic6J1N5bmMgdW5hdmFpbGFibGUnfSkK
+from http.server import BaseHTTPRequestHandler
+from urllib.parse import urlsplit,parse_qs
+import os,json,hmac,sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from tools.sync import redis,current,sync
+
+class handler(BaseHTTPRequestHandler):
+ def respond(self,status,obj,public=False):
+  body=json.dumps(obj,separators=(',',':'),allow_nan=False).encode()
+  self.send_response(status)
+  self.send_header('Content-Type','application/json')
+  self.send_header('Cache-Control','public, s-maxage=300, max-age=0' if public else 'no-store')
+  self.send_header('Content-Length',str(len(body)))
+  self.end_headers();self.wfile.write(body)
+ def do_GET(self):
+  view=parse_qs(urlsplit(self.path).query).get('view',['run'])[0]
+  if view not in ('status','LIVE','PTU','run'):return self.respond(400,{'error':'Invalid view'})
+  if view=='run':
+   secret=os.getenv('CRON_SECRET')
+   if not secret or not hmac.compare_digest(self.headers.get('Authorization',''),'Bearer '+secret):return self.respond(401,{'error':'Scheduled access only'})
+  if not all(os.getenv(k) for k in ['UPSTASH_REDIS_REST_URL','UPSTASH_REDIS_REST_TOKEN']):return self.respond(503,{'error':'Sync storage not configured'})
+  try:
+   if view=='status':return self.respond(200,json.loads(redis('GET','ssstrike:v2:status') or '{}'),True)
+   if view1='run':
+    data=current(view,True)
+    return self.respond(200 if data else 404,data or {'error':'No equipment snapshot'},True)
+   if not redis('SET','ssstrike:v2:lock','busy','NX','EX','330'):return self.respond(409,{'error':'Already running'})
+   try:
+    report={}
+    for ch in ('LIVE','PTU'):
+     report[ch]=sync(ch,remote=True)
+     redis('SET','ssstrike:v2:status',json.dumps(report))
+    return self.respond(502 if any('error' in r for r in report.values()) else 200,report)
+   finally:redis('DEL','ssstrike:v2:lock')
+  except Exception:return self.respond(503,{'error':'Sync unavailable'})
+ def do_POST(self):
+  origin=urlsplit(self.headers.get('Origin',''))
+  if origin.netloc!=self.headers.get('Host') or origin.scheme not in ('http','https') or self.headers.get('X-SSstrike-Action')!='PTU':
+   return self.respond(403,{'error':'Same-origin requests only'})
+  if not all(os.getenv(k) for k in ['UPSTASH_REDIS_REST_URL','UPSTASH_REDIS_REST_TOKEN']):
+   return self.respond(503,{'error':'Sync storage not configured'})
+  try:
+   if not redis('SET','ssstrike:v2:lock','manual','NX','EX','330'):return self.respond(409,{'error':'Update already running'})
+   try:
+    if not redis('SET','ssstrike:v2:ptu-cooldown','1','NX','EX','900'):
+     return self.respond(429,{'error':'PTU checked within 15 minutes. Reload snapshots to see results.'})
+    result=sync('PTU',remote=True,force=True)
+    report=json.loads(redis('GET','ssstrike:v2:status') or '{}')
+    report['PTU']=result
+    redis('SET','ssstrike:v2:status',json.dumps(report))
+    if 'error' in result:return self.respond(502,{'error':result['state']})
+    return self.respond(200,result)
+   finally:redis('DEL','ssstrike:v2:lock')
+  except Exception:return self.respond(503,{'error':'Sync unavailable'})
