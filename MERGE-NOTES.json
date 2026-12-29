@@ -1,0 +1,20 @@
+{
+  "source": "/home/sentia/workspace/projects/tasks/dlg_20261229T042017Z_main_0e820312ee/ssstrike-v5",
+  "archive": "/home/sentia/workspace/inbox/telegram/2026-12-29/20261229T173837Z-AgADBgkAAtRgoEU_SSSTRIKE-Deck-REP.zip",
+  "extracted_archive": "projects/ssstrike-merge/ssstrike-deck",
+  "source_index_sha256": "794986425928d548f2188087c0bf49615a2df736e29da16b843c4e9be3d57672",
+  "archive_index_sha256": "d6e1c7c3605ab9409691a70b972719faba75888892ef2291c09113ab8094dc28",
+  "merged_index_sha256": "e18f2015a31aa96db1ed124e8407ac8c5b12e4f3f4258c954ef994dad270fb64",
+  "preserved": [
+    "Existing Resources module and QUICK_RESOURCES links",
+    "All existing data files, assets, favicons and production API routes",
+    "Existing filter pills, cross-tab search and Data Hub tabs",
+    "Existing backdrop assets and production authentication behavior",
+    "Existing vercel-merge.json (identical in source and archive)"
+  ],
+  "merged_features": [
+    "Reputation planner with 42 factions, rank progress, mission simulation and local persistence",
+    "Multi-ship comparison for current fit plus up to three saved or factory ships",
+    "Direct /?rep link and Compare ships calculator entry point"
+  ]
+}
